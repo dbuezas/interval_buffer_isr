@@ -1,0 +1,18 @@
+CBMC version 6.8.0 (cbmc-6.8.0) 64-bit x86_64 macos
+Type-checking CMBC-check
+Generating GOTO Program
+Adding CPROVER library (armel)
+Removal of function pointers and virtual functions  
+Generic Property Instrumentation
+Removing unused functions
+Performing a forwards-backwards reachability slice
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Building error trace
+Running propositional reduction
+SAT checker: instance is SATISFIABLE
+Building error trace
+Running propositional reduction
